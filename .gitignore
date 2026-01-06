@@ -1,0 +1,5 @@
+# All SSL keys and certificates
+*/certs/
+
+*.env
+*/node_modules
